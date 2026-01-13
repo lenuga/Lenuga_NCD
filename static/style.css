@@ -1,0 +1,140 @@
+html {
+    height: 100%;
+    margin: 0;
+    background-color: #fbfaf9;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Section */
+.container {
+    padding: 40px 20px;
+    background: linear-gradient(45deg, #51e9a2, #eb2574, #5e4df7);
+    background-size: 300% 300%;
+    animation: change-gradient 11s ease-in-out infinite;
+    color: white;
+}
+
+@keyframes change-gradient {
+    0% { background-position: 0 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0 50%; }
+}
+
+.heading_font {
+    font-family: 'Pacifico', cursive;
+    font-size: 45px;
+    letter-spacing: 2px;
+}
+
+.description p {
+    font-style: italic;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+/* Form Container */
+.ml-container {
+    margin: 40px auto;
+    width: 400px;
+    background: #ffffff;
+    padding: 30px 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+}
+.ml-container:hover {
+    transform: translateY(-1px);
+}
+
+/* Floating label input field */
+.form-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px 1px;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.form-input:focus {
+    border-color: #5e4df7;
+    box-shadow: 0 0 10px rgba(94, 77, 247, 0.3);
+}
+
+/* Floating placeholder */
+.form-group label {
+    position: absolute;
+    left: 15px;
+    top: 14px;
+    color: #888;
+    font-size: 15px;
+    pointer-events: none;
+    transition: 0.3s ease;
+}
+
+.form-input:focus + label,
+.form-input:not(:placeholder-shown) + label {
+    top: -10px;
+    left: 12px;
+    background: white;
+    padding: 0 5px;
+    font-size: 12px;
+    color: #5e4df7;
+}
+
+/* Predict Button */
+.my-cta-button {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(45deg, #8df595, #51e9a2);
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.my-cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.3);
+}
+
+.my-cta-button:active {
+    transform: scale(0.97);
+}
+
+/* Footer */
+.footer {
+    padding: 20px;
+    background: linear-gradient(45deg, #443B96, #F60B68, #F4483A);
+    background-size: 500% 500%;
+    animation: change-gradient 10s ease-in-out infinite;
+}
+
+.footer-description {
+    color: #ffffff;
+    font-size: 12px;
+}
+
+body {
+    background-image: url("{{ url_for('static', filename='healthy_bg.jpg') }}");
+}
